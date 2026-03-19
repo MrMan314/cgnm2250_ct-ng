@@ -12,8 +12,8 @@ if [ "${CT_LIBC_UCLIBC_NG}" = "y" ]; then
     libc_src="http://downloads.uclibc-ng.org/releases/${CT_LIBC_VERSION}"
 else
     uclibc_name="uClibc"
-    libc_src="http://www.uclibc.org/downloads
-              http://www.uclibc.org/downloads/old-releases"
+    libc_src="https://web.archive.org/web/20250525035901im_/https://www.uclibc.org/downloads
+              https://web.archive.org/web/20250525035901im_/https://www.uclibc.org/downloads/old-releases"
 fi
 
 # Download uClibc

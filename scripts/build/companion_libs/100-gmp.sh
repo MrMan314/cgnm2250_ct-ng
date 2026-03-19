@@ -90,6 +90,7 @@ do_gmp_backend() {
     fi
 
     CT_DoExecLog CFG                                \
+    CC=clang++                                      \
     CFLAGS="${cflags} -fexceptions"                 \
     LDFLAGS="${ldflags}"                            \
     "${CT_SRC_DIR}/gmp-${CT_GMP_VERSION}/configure" \
